@@ -14,3 +14,6 @@ Crowd-based requirements engineering (CrowdRE) is a generic term for automated o
 
 
 
+_1. E. C. Groen et al., "The Crowd in Requirements Engineering: The Landscape and Challenges," in IEEE Software, vol. 34, no. 2_
+
+
