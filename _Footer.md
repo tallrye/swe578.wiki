@@ -1,0 +1,1 @@
+_1. E. C. Groen et al., "The Crowd in Requirements Engineering: The Landscape and Challenges," in IEEE Software, vol. 34, no. 2_
