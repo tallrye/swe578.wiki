@@ -23,7 +23,7 @@ Once you have the crowd, next up, there must be a way for this crowd to give fee
 
 All of these feedbacks produce a message written in natural language. In order to analyze the feedback gathered from the channels mentioned above, the CrowdRE uses approaches such as linguistic analysis techniques like text-mining, sentiment analysis, irrelevant feedback filtering and structured techniques like bug reports and feature requests. [1] 
 
-**Classification**
+### Classification
 
 A feedback might be a bug request, a description of a problem, description of a bug or an error. Alternatively, a feedback might be a feature request or improvement suggestions on content or functionality.[2] Finally, a feedback can hold different sentences for both errors and feature requests. 
 
@@ -33,7 +33,7 @@ To classify the feedback, NLP techniques are being used. These techniques can de
 
 Furthermore, it is also important to identify the source of the feedback; which will bring us to the second issue about the classification and it is the classification of the stakeholders. For instance, Github may have many positive reviews by the software engineers, but it might not be the case for other professionals when they're try to use Github for version control. Classifying the stakeholders will help to identify use-patterns and common needs. Thus, prioritization of the requirements will be more focused and to-the-point.
 
-**Challenge: Motivation**
+### Challenge: Motivation
 
 Motivating the crowd is a big challenge in CrowdRE process. One way to motivate users is to show them the benefit of their feedbacks. For instance, adding the most-wanted features to the product or fixing the bugs would be a preliminary motivation for users to keep giving feedback. This would be an indication of that feedbacks have been taken into consideration. Therefore, community management can be counted as an important tool for motivation.
 
