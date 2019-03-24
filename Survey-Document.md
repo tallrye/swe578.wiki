@@ -47,4 +47,4 @@ _3. R. Collobert, J. Weston, L. Bottou, M. Karlen, K. Kavukcuoglu, P. Kuksa, "Na
 
 _4. W. Maalej, H. Nabil, “Bug report, feature request, or simply praise? on automatically classifying app reviews,” in Proceedings of the 23th IEEE International Requirements Engineering Conference. IEEE, 2015, pp. 116–125._
 
-_5. Morschheuser, Benedikt & Hamari, Juho & Koivisto, Jonna. (2016). Gamification in Crowdsourcing: A Review. 10.1109/HICSS.2016.543. _
+_5. Morschheuser, Benedikt & Hamari, Juho & Koivisto, Jonna. (2016). Gamification in Crowdsourcing: A Review. 10.1109/HICSS.2016.543._
