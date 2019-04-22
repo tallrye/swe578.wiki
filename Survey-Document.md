@@ -53,9 +53,17 @@ Gamification is another incentive to be used as a motivational instrument. There
 
 ## 3. Monitoring
 
-## 4. Legal Concerns
+## 4. Legal & Ethical Concerns
 
-## 4. Conclusion
+User consent is a hot topic of today's digital world. Since CrowdRE activities take huge advantage of public users, the legal & ethical aspects of these users' information must be handled delicately. 
+
+Let's review these concerns briefly.
+
+* **Abuse of personal information:** Hackers may find an access on the collection of the personal information and use it for some illegal purposes.
+* **Privacy:** Privacy can be defined as that the individual ability to control personally information about oneself which consider as the most important thing in digital age.[6] The methods, operations and algorithms used to gather and analyze the crowd data must be must be hidden as a black-box model in order to protect the privacy of the user.
+
+## 5. Conclusion
+
 Current RE practices are considered "decision-centric" processes because requirements elicitation process mainly based on intuitive knowledge, domain experience of the stakeholders or some logical schemas. In an ideal world, a carefully-crafted combination of computational intelligence and human expertise would be great improvement for the RE process. 
 
 In CrowdRE, the center of the requirements process shifts from carefully selected experienced stakeholders to group of unknown users. Unquestionably this is is good because those users are the reasons for building such software in the first place. However, "distilling" those random reviews into qualified feedbacks is not an easy task. As we saw on this paper, technology can come to our aid for collecting, categorizing and analyzing these feedbacks. But that is not enough; we also need to be more planned and systematic to conduct the better CrowdRE process.
@@ -71,3 +79,5 @@ _3. R. Collobert, J. Weston, L. Bottou, M. Karlen, K. Kavukcuoglu, P. Kuksa, "Na
 _4. W. Maalej, H. Nabil, “Bug report, feature request, or simply praise? on automatically classifying app reviews,” in Proceedings of the 23th IEEE International Requirements Engineering Conference. IEEE, 2015, pp. 116–125._
 
 _5. Morschheuser, Benedikt & Hamari, Juho & Koivisto, Jonna. (2016). Gamification in Crowdsourcing: A Review. 10.1109/HICSS.2016.543._
+
+_6. A, Bashayr & T, Roba & A, Fedaa & Allouh, Danar & M, Hemalatha. (2017). Legal and Ethical Issues of Crowdsourcing. International Journal of Computer Applications. 167. 1-3. 10.5120/ijca2017914324. _
